@@ -39,7 +39,10 @@ Python-Projects/
     └── marks_calculator.py
 ```
 
-## Author
 
-Priyanshi Mishra
+## Google Colab Notebook
+
+[Open Week 1 - Python Basics]
+(https://colab.research.google.com/drive/1Cox0mJkdz7Ct4xLU4KbK9g_5nDlXhSmu?usp=sharing)
+
 
